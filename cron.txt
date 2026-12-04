@@ -1,0 +1,1 @@
+while true; do curl -s http://localhost:8080/scheduler/cron/ae9df961b7afed47e855; sleep 60; done
